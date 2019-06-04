@@ -1,0 +1,1 @@
+This is C# library containing boilerplate code to interact with RabbitMQ server.
